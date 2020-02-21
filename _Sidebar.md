@@ -1,1 +1,1 @@
-[https://github.com/KirillBogatikov/BattleShipGame/wiki/Home](Главная)
+* [Главная](https://github.com/KirillBogatikov/BattleShipGame/wiki/Home)
