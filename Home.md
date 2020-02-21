@@ -1,3 +1,19 @@
 # Морской бой Remastered  
-  
+![F6yFDw](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/F6yFDw.png)
 Первая версия этой игры была выпущена аж 2 года назад, но потом ее постигла трагическая судьба - она была заброшена(  
+Есесно и го**окод в приложений написан знатный, да и Java уже не 8 а 13... В общем пришло время обновить игрушку.  
+План боевых действий:
+- переработать UI (все еще Swing),
+- реализовать мультиплеер по протоколу UDP,
+- пофиксить баги,
+- пофиксить баги, появившиеся после фикса багов,
+- ~открыть RefactoringGuru~,
+- ~закрыть RefactoringGuru~,
+- ~запушить в мастер~.
+
+Нарисовал я [тут в Figma](https://www.figma.com/file/Leti1OrTFzuuKNUn6Stxqu/Untitled?node-id=0%3A1) экранчики, но для удобства пихну сюда (на фигму пойдут прошаренные):
+![dnGa8T](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/dnGa8T.png)  
+![N0MoCR](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/N0MoCR.png)  
+![8ZTqPN](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/8ZTqPN.png)  
+![gL9QBp](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/gL9QBp.png)  
+![JuVYEK](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/JuVYEK.png)  
