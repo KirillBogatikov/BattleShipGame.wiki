@@ -1,0 +1,1 @@
+[https://github.com/KirillBogatikov/BattleShipGame/wiki/Home](Главная)
