@@ -28,6 +28,7 @@
 
 ### Экраны  
 Нарисовал я [тут в Figma](https://www.figma.com/file/Leti1OrTFzuuKNUn6Stxqu/Untitled?node-id=0%3A1) экранчики, но для удобства пихну сюда (на фигму пойдут прошаренные):
+![yUtr8A](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/yUtrA8.png)  
 ![dnGa8T](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/dnGa8T.png)  
 ![N0MoCR](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/N0MoCR.png)  
 ![8ZTqPN](https://raw.githubusercontent.com/wiki/KirillBogatikov/BattleShipGame/images/8ZTqPN.png)  
